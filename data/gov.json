@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:45:42Z",
+ "updated": "2026-12-10T05:04:30Z",
  "bills": [
   {
    "id": "H.R. 3633",
@@ -30,25 +30,18 @@
  ],
  "rules": [
   {
+   "title": "Privacy Act of 1974; System of Records",
+   "agency": "National Credit Union Administration",
+   "type": "Notice",
+   "date": "2026-12-09",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records"
+  },
+  {
    "title": "Notice Pursuant to the National Cooperative Research and Production Act of 1993-Blockchain Security Standards Council, Inc.",
    "agency": "Justice Department",
    "type": "Notice",
    "date": "2026-11-10",
    "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22912/notice-pursuant-to-the-national-cooperative-research-and-production-act-of-1993-blockchain-security"
-  },
-  {
-   "title": "Threshold for the Requirement To Collect, Retain, and Transmit Information on Funds Transfers and Transmittals of Funds That Begin or End Outside the…",
-   "agency": "Treasury Department",
-   "type": "Proposed Rule",
-   "date": "2026-11-09",
-   "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and"
-  },
-  {
-   "title": "Agency Information Collection Activities: Proposed Information Collection; Submission for OMB Review; Applications for Licensing or Registration To I…",
-   "agency": "Treasury Department",
-   "type": "Notice",
-   "date": "2026-10-29",
-   "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22036/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review"
   },
   {
    "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jur…",
@@ -73,63 +66,63 @@
   }
  ],
  "rwa": {
-  "total": 2474677654,
+  "total": 2480657121,
   "count": 103,
   "top": [
    {
     "name": "Re",
-    "tvl": 413363103,
-    "d1": -1.575885340252043,
-    "d7": -6.394153010435502,
+    "tvl": 406587762,
+    "d1": -1.649580648391293,
+    "d7": -7.830475759004813,
     "url": "https://defillama.com/protocol/re"
    },
    {
     "name": "Huma",
-    "tvl": 385481309,
-    "d1": 7.391296401899012,
-    "d7": -4.2877406424836835,
+    "tvl": 391325723,
+    "d1": 1.523935219132369,
+    "d7": -3.701028493436368,
     "url": "https://defillama.com/protocol/huma"
    },
    {
     "name": "Ethena USDtb",
-    "tvl": 318964516,
-    "d1": -0.03015079100754292,
-    "d7": 0.54382512199129,
+    "tvl": 318772759,
+    "d1": -0.054126636436095055,
+    "d7": 0.49001920188712234,
     "url": "https://defillama.com/protocol/ethena-usdtb"
    },
    {
     "name": "R25",
-    "tvl": 196469816,
-    "d1": -0.014656456516732419,
-    "d7": 0.5163541491140222,
+    "tvl": 196540701,
+    "d1": 0.037514575802617856,
+    "d7": 0.26513020784926766,
     "url": "https://defillama.com/protocol/r25"
    },
    {
     "name": "RealT Tokens",
-    "tvl": 155074641,
-    "d1": -0.013527386651503548,
-    "d7": 0.017850260107039162,
+    "tvl": 155106702,
+    "d1": 0.025662361522265087,
+    "d7": 0.050983061892566184,
     "url": "https://defillama.com/protocol/realt-tokens"
    },
    {
     "name": "Theo Network thUSD",
-    "tvl": 130050804,
-    "d1": -0.0023407543263260777,
-    "d7": -5.6170988108780335,
+    "tvl": 130055279,
+    "d1": 0.0034413527118459797,
+    "d7": -5.062040545533421,
     "url": "https://defillama.com/protocol/theo-network-thusd"
    },
    {
     "name": "USD AI",
-    "tvl": 125707573,
-    "d1": -0.006988261106272375,
-    "d7": -7.333575664380305,
+    "tvl": 125752146,
+    "d1": 0.03724662374192178,
+    "d7": -0.10725143882200427,
     "url": "https://defillama.com/protocol/usd-ai"
    },
    {
     "name": "Valos",
-    "tvl": 106817387,
-    "d1": -0.03288998247990094,
-    "d7": 0.06586604193120138,
+    "tvl": 106879857,
+    "d1": 0.06460089849569783,
+    "d7": 0.21967240741356875,
     "url": "https://defillama.com/protocol/valos"
    }
   ]
