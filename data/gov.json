@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:06:03Z",
+ "updated": "2026-12-13T05:38:47Z",
  "bills": [
   {
    "id": "H.R. 3633",
@@ -30,18 +30,25 @@
  ],
  "rules": [
   {
+   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "agency": "Federal Deposit Insurance Corporation",
+   "type": "Notice",
+   "date": "2026-12-14",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised"
+  },
+  {
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requireme…",
+   "agency": "Federal Deposit Insurance Corporation",
+   "type": "Rule",
+   "date": "2026-12-14",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+  },
+  {
    "title": "Privacy Act of 1974; System of Records",
    "agency": "National Credit Union Administration",
    "type": "Notice",
    "date": "2026-12-09",
    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records"
-  },
-  {
-   "title": "Notice Pursuant to the National Cooperative Research and Production Act of 1993-Blockchain Security Standards Council, Inc.",
-   "agency": "Justice Department",
-   "type": "Notice",
-   "date": "2026-11-10",
-   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22912/notice-pursuant-to-the-national-cooperative-research-and-production-act-of-1993-blockchain-security"
   },
   {
    "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jur…",
@@ -66,63 +73,63 @@
   }
  ],
  "rwa": {
-  "total": 2273852563,
+  "total": 2243753706,
   "count": 104,
   "top": [
    {
     "name": "Huma",
-    "tvl": 371900181,
-    "d1": 1.6037779436298223,
-    "d7": 2.4954860017518428,
+    "tvl": 372059070,
+    "d1": 0.29213701106023393,
+    "d7": 5.5711061954285555,
     "url": "https://defillama.com/protocol/huma"
    },
    {
     "name": "Ethena USDtb",
-    "tvl": 320317300,
-    "d1": 0.02572480917513076,
-    "d7": 0.8149285566185114,
+    "tvl": 320302517,
+    "d1": 0.006294326296867325,
+    "d7": 0.7716006050864053,
     "url": "https://defillama.com/protocol/ethena-usdtb"
    },
    {
     "name": "Re",
-    "tvl": 306913591,
-    "d1": -9.90356906276783,
-    "d7": -28.824908729840715,
+    "tvl": 276789790,
+    "d1": -9.815005557383287,
+    "d7": -34.737866389412545,
     "url": "https://defillama.com/protocol/re"
    },
    {
     "name": "RealT Tokens",
-    "tvl": 155094424,
-    "d1": 0.01606625029015163,
-    "d7": 0.03998869602912691,
+    "tvl": 155087372,
+    "d1": -0.001461646733531552,
+    "d7": 0.029335628753486276,
     "url": "https://defillama.com/protocol/realt-tokens"
    },
    {
     "name": "USD AI",
-    "tvl": 131233407,
-    "d1": 6.803851686019087,
-    "d7": 4.410694598693453,
+    "tvl": 131411133,
+    "d1": 0.14044219094454036,
+    "d7": 4.642003550558769,
     "url": "https://defillama.com/protocol/usd-ai"
    },
    {
     "name": "Theo Network thUSD",
-    "tvl": 128448655,
-    "d1": 0.002234907918392537,
-    "d7": -1.7128098934276181,
+    "tvl": 128447286,
+    "d1": -0.0023893007491437857,
+    "d7": -1.7080113198189366,
     "url": "https://defillama.com/protocol/theo-network-thusd"
    },
    {
     "name": "R25",
-    "tvl": 110536470,
-    "d1": -43.76674406622809,
-    "d7": -43.65899387969742,
+    "tvl": 110616181,
+    "d1": 0.07304101133756546,
+    "d7": -43.64988709990579,
     "url": "https://defillama.com/protocol/r25"
    },
    {
     "name": "Valos",
-    "tvl": 106885947,
-    "d1": 0.019805243274035433,
-    "d7": 0.19347663844149565,
+    "tvl": 106898956,
+    "d1": 0.03976127065747903,
+    "d7": 0.16694910256961748,
     "url": "https://defillama.com/protocol/valos"
    }
   ]
