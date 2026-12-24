@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:59:05Z",
+ "updated": "2026-12-24T19:59:46Z",
  "bills": [
   {
    "id": "H.R. 3633",
@@ -73,64 +73,64 @@
   }
  ],
  "rwa": {
-  "total": 2238650448,
+  "total": 2235991271,
   "count": 105,
   "top": [
    {
     "name": "Huma",
-    "tvl": 408001187,
-    "d1": 7.2240371819918465,
-    "d7": 12.081753376069045,
+    "tvl": 406474107,
+    "d1": -0.37547711274240214,
+    "d7": 12.327232397747494,
     "url": "https://defillama.com/protocol/huma"
    },
    {
     "name": "Ethena USDtb",
-    "tvl": 335499075,
-    "d1": -0.46230796823950016,
-    "d7": -4.529572248517326,
+    "tvl": 335996867,
+    "d1": 0.14837371509828756,
+    "d7": -4.298698817593987,
     "url": "https://defillama.com/protocol/ethena-usdtb"
    },
    {
     "name": "Re",
-    "tvl": 265543213,
-    "d1": -0.2040090966837056,
-    "d7": -1.38274653223246,
+    "tvl": 259832794,
+    "d1": -2.1490536463100227,
+    "d7": -3.5191604432029635,
     "url": "https://defillama.com/protocol/re"
    },
    {
     "name": "RealT Tokens",
-    "tvl": 155044834,
-    "d1": -0.00910904702020332,
-    "d7": -0.005800684295991232,
+    "tvl": 155072837,
+    "d1": 0.020731239990240624,
+    "d7": 0.00971203117916275,
     "url": "https://defillama.com/protocol/realt-tokens"
    },
    {
-    "name": "Theo Network thUSD",
-    "tvl": 125662831,
-    "d1": -0.0035693478694867053,
-    "d7": -1.5974473716091069,
-    "url": "https://defillama.com/protocol/theo-network-thusd"
-   },
-   {
     "name": "R25",
-    "tvl": 124336449,
-    "d1": 11.610938356834751,
-    "d7": 21.06775377083592,
+    "tvl": 129998937,
+    "d1": 4.932685420573861,
+    "d7": 18.057014961558536,
     "url": "https://defillama.com/protocol/r25"
    },
    {
-    "name": "Valos",
-    "tvl": 106861434,
-    "d1": 0.025363359666471297,
-    "d7": 0.1409934183335082,
-    "url": "https://defillama.com/protocol/valos"
+    "name": "Theo Network thUSD",
+    "tvl": 125657035,
+    "d1": -0.0061500931882960685,
+    "d7": -1.6064426124016364,
+    "url": "https://defillama.com/protocol/theo-network-thusd"
    },
    {
     "name": "Ember",
-    "tvl": 106361526,
-    "d1": 0.36202079646872676,
-    "d7": 1.1444088430221626,
+    "tvl": 110182492,
+    "d1": 3.6190080474008255,
+    "d7": 6.691730138631698,
     "url": "https://defillama.com/protocol/ember"
+   },
+   {
+    "name": "Valos",
+    "tvl": 106923123,
+    "d1": 0.06602563844073472,
+    "d7": 0.16765427517061937,
+    "url": "https://defillama.com/protocol/valos"
    }
   ]
  }
