@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:56:15Z",
+ "updated": "2027-01-01T21:21:15Z",
  "bills": [
   {
    "id": "H.R. 3633",
@@ -29,6 +29,13 @@
   }
  ],
  "rules": [
+  {
+   "title": "Privacy Act; Systems of Records",
+   "agency": "Treasury Department",
+   "type": "Notice",
+   "date": "2027-01-04",
+   "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records"
+  },
   {
    "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framewor…",
    "agency": "Treasury Department",
@@ -80,63 +87,63 @@
   }
  ],
  "rwa": {
-  "total": 2268803698,
+  "total": 2263408357,
   "count": 104,
   "top": [
    {
     "name": "Huma",
-    "tvl": 419296084,
-    "d1": 0.3740549766380781,
-    "d7": 3.121312808338743,
+    "tvl": 418870067,
+    "d1": -0.09670818373115253,
+    "d7": -1.902056044505656,
     "url": "https://defillama.com/protocol/huma"
    },
    {
     "name": "Ethena USDtb",
-    "tvl": 337713944,
-    "d1": 0.6488458684659832,
-    "d7": 0.5110395358111077,
+    "tvl": 337735648,
+    "d1": -0.0386637045398146,
+    "d7": 0.5067416215887022,
     "url": "https://defillama.com/protocol/ethena-usdtb"
    },
    {
     "name": "Re",
-    "tvl": 260182600,
-    "d1": 4.197248134790257,
-    "d7": 0.13462734246090236,
+    "tvl": 259970422,
+    "d1": -0.07795426339127687,
+    "d7": -0.058560124649957856,
     "url": "https://defillama.com/protocol/re"
    },
    {
     "name": "RealT Tokens",
-    "tvl": 155053030,
-    "d1": -0.007496483058375247,
-    "d7": -0.012772741695954437,
+    "tvl": 155082967,
+    "d1": 0.019307781686933367,
+    "d7": 0.0022177938255651952,
     "url": "https://defillama.com/protocol/realt-tokens"
    },
    {
     "name": "R25",
-    "tvl": 132045261,
-    "d1": 0.6082824544239855,
-    "d7": 1.5741082908017603,
+    "tvl": 132164922,
+    "d1": 0.09062169833002542,
+    "d7": 0.8212579775042315,
     "url": "https://defillama.com/protocol/r25"
    },
    {
     "name": "Theo Network thUSD",
-    "tvl": 125673428,
-    "d1": 0.003917652295285734,
-    "d7": 0.01304642475521689,
+    "tvl": 125661081,
+    "d1": -0.002700253868582081,
+    "d7": -0.003649642504115036,
     "url": "https://defillama.com/protocol/theo-network-thusd"
    },
    {
     "name": "Ember",
-    "tvl": 111356021,
-    "d1": 0.4939291088301303,
-    "d7": 1.065077640246372,
+    "tvl": 111197282,
+    "d1": -0.14255125285235692,
+    "d7": 0.3158178590570344,
     "url": "https://defillama.com/protocol/ember"
    },
    {
     "name": "Valos",
-    "tvl": 107004703,
-    "d1": -0.09443814446412091,
-    "d7": 0.07629829469426852,
+    "tvl": 107039032,
+    "d1": 0.0009765509848165266,
+    "d7": 0.08253869135977254,
     "url": "https://defillama.com/protocol/valos"
    }
   ]
